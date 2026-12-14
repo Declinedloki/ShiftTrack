@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+shifttrack.db
+.env
+.DS_Store
+*.db
+.pytest_cache/
+.coverage
